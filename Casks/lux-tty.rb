@@ -1,9 +1,9 @@
 cask "lux-tty" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "0.1.2"
-  sha256 arm:   "cf25b8b2164942149fde25c87330db78501ac1fcbcc6d8f0ad2bfa1dd5d69519",
-         intel: "d22d4422e4d0b71aacf8e24b26b1a90faba8d283cbc678846ab3ab3dd21a0d5d"
+  version "0.1.3"
+  sha256 arm:   "c558dc9f7231411691550f40d9fd63e77c87686afbe0395ce7d2489cfc4ba86f",
+         intel: "4896508f756f81e46d8c7c7b6e6e2f67ec0ed820bb8e679c1bc3d438798344a4"
 
   url "https://github.com/Vib0/lux-tty/releases/download/v#{version}/Lux-mac-#{arch}.dmg"
   name "Lux"
